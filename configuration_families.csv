@@ -1,0 +1,717 @@
+config_id,family_id,family_name,parent_family_id
+136,56,Angara,
+136,180,Angara 1.2,56
+53,56,Angara,
+53,180,Angara 1.2,56
+73,56,Angara,
+73,179,Angara A5,56
+196,56,Angara,
+196,179,Angara A5,56
+504,56,Angara,
+504,179,Angara A5,56
+69,57,Antares,
+69,181,Antares 100,57
+63,57,Antares,
+63,181,Antares 100,57
+59,57,Antares,
+59,181,Antares 100,57
+165,57,Antares,
+165,182,Antares 200,57
+210,57,Antares,
+210,182,Antares 200,57
+487,57,Antares,
+487,183,Antares 300,57
+219,59,Ariane,
+220,59,Ariane,
+221,59,Ariane,
+222,59,Ariane,
+222,60,Ariane 4,59
+223,59,Ariane,
+223,60,Ariane 4,59
+224,59,Ariane,
+224,60,Ariane 4,59
+225,59,Ariane,
+225,60,Ariane 4,59
+226,59,Ariane,
+226,60,Ariane 4,59
+227,59,Ariane,
+227,60,Ariane 4,59
+20,59,Ariane,
+20,61,Ariane 5,59
+215,59,Ariane,
+215,61,Ariane 5,59
+18,59,Ariane,
+18,61,Ariane 5,59
+131,59,Ariane,
+131,61,Ariane 5,59
+146,59,Ariane,
+146,61,Ariane 5,59
+149,59,Ariane,
+149,61,Ariane 5,59
+506,59,Ariane,
+506,62,Ariane 6,59
+121,59,Ariane,
+121,62,Ariane 6,59
+553,59,Ariane,
+553,62,Ariane 6,59
+512,59,Ariane,
+512,62,Ariane 6,59
+116,59,Ariane,
+116,62,Ariane 6,59
+218,63,ASLV,
+213,64,Astra Rocket,
+526,64,Astra Rocket,
+228,65,Athena,
+229,65,Athena,
+230,66,Atlas,
+231,66,Atlas,
+183,66,Atlas,
+232,66,Atlas,
+233,66,Atlas,
+234,66,Atlas,
+235,66,Atlas,
+236,66,Atlas,
+237,66,Atlas,
+237,188,Atlas D,66
+238,66,Atlas,
+238,184,Atlas E,66
+239,66,Atlas,
+239,184,Atlas E,66
+240,66,Atlas,
+240,184,Atlas E,66
+241,66,Atlas,
+241,184,Atlas E,66
+242,66,Atlas,
+242,184,Atlas E,66
+243,66,Atlas,
+243,184,Atlas E,66
+244,66,Atlas,
+244,185,Atlas F,66
+245,66,Atlas,
+245,185,Atlas F,66
+246,66,Atlas,
+246,185,Atlas F,66
+247,66,Atlas,
+247,185,Atlas F,66
+248,66,Atlas,
+248,185,Atlas F,66
+249,66,Atlas,
+249,185,Atlas F,66
+250,66,Atlas,
+251,66,Atlas,
+252,66,Atlas,
+253,66,Atlas,
+253,186,Atlas II,66
+254,66,Atlas,
+254,186,Atlas II,66
+255,66,Atlas,
+255,186,Atlas II,66
+471,66,Atlas,
+471,187,Atlas III,66
+472,66,Atlas,
+472,187,Atlas III,66
+162,66,Atlas,
+162,188,Atlas D,66
+256,66,Atlas,
+256,188,Atlas D,66
+259,66,Atlas,
+259,188,Atlas D,66
+257,66,Atlas,
+257,188,Atlas D,66
+258,66,Atlas,
+258,188,Atlas D,66
+260,66,Atlas,
+260,188,Atlas D,66
+261,66,Atlas,
+261,188,Atlas D,66
+182,66,Atlas,
+182,174,Atlas V,66
+16,66,Atlas,
+16,174,Atlas V,66
+83,66,Atlas,
+83,174,Atlas V,66
+28,66,Atlas,
+28,174,Atlas V,66
+111,66,Atlas,
+111,174,Atlas V,66
+4,66,Atlas,
+4,174,Atlas V,66
+214,66,Atlas,
+214,174,Atlas V,66
+262,66,Atlas,
+262,174,Atlas V,66
+8,66,Atlas,
+8,174,Atlas V,66
+1,66,Atlas,
+1,174,Atlas V,66
+27,66,Atlas,
+27,174,Atlas V,66
+166,66,Atlas,
+166,174,Atlas V,66
+535,211,Baguette,
+264,68,Blue Scout,
+265,68,Blue Scout,
+461,2,Ceres-1,
+500,2,Ceres-1,
+495,69,Taepodong,
+272,70,Titan,
+272,198,Titan 34D,196
+272,196,Titan III,70
+275,72,Delta,
+275,178,Delta I,72
+276,72,Delta,
+276,178,Delta I,72
+277,72,Delta,
+277,178,Delta I,72
+278,72,Delta,
+278,178,Delta I,72
+279,72,Delta,
+279,178,Delta I,72
+280,72,Delta,
+280,178,Delta I,72
+281,72,Delta,
+281,178,Delta I,72
+282,72,Delta,
+282,178,Delta I,72
+283,72,Delta,
+283,178,Delta I,72
+284,72,Delta,
+284,178,Delta I,72
+285,72,Delta,
+285,178,Delta I,72
+286,72,Delta,
+286,178,Delta I,72
+287,72,Delta,
+287,178,Delta I,72
+288,72,Delta,
+288,178,Delta I,72
+289,72,Delta,
+289,178,Delta I,72
+290,72,Delta,
+290,178,Delta I,72
+291,72,Delta,
+291,178,Delta I,72
+292,72,Delta,
+292,178,Delta I,72
+293,72,Delta,
+293,178,Delta I,72
+294,72,Delta,
+294,178,Delta I,72
+295,72,Delta,
+295,178,Delta I,72
+296,72,Delta,
+296,178,Delta I,72
+297,72,Delta,
+297,178,Delta I,72
+189,73,Thor,
+159,72,Delta,
+159,177,Delta II,72
+307,72,Delta,
+307,177,Delta II,72
+298,72,Delta,
+298,177,Delta II,72
+155,72,Delta,
+155,177,Delta II,72
+151,72,Delta,
+151,177,Delta II,72
+306,72,Delta,
+306,177,Delta II,72
+304,72,Delta,
+304,177,Delta II,72
+309,72,Delta,
+309,177,Delta II,72
+467,72,Delta,
+467,177,Delta II,72
+308,72,Delta,
+308,177,Delta II,72
+140,72,Delta,
+140,177,Delta II,72
+301,72,Delta,
+301,177,Delta II,72
+300,72,Delta,
+300,177,Delta II,72
+305,72,Delta,
+305,177,Delta II,72
+81,72,Delta,
+81,177,Delta II,72
+157,72,Delta,
+157,177,Delta II,72
+302,72,Delta,
+302,177,Delta II,72
+99,72,Delta,
+99,177,Delta II,72
+303,72,Delta,
+303,177,Delta II,72
+154,72,Delta,
+154,177,Delta II,72
+88,72,Delta,
+88,177,Delta II,72
+299,72,Delta,
+299,177,Delta II,72
+105,72,Delta,
+105,177,Delta II,72
+56,72,Delta,
+56,177,Delta II,72
+75,72,Delta,
+75,177,Delta II,72
+310,72,Delta,
+21,72,Delta,
+21,175,Delta IV,72
+458,72,Delta,
+458,175,Delta IV,72
+33,72,Delta,
+33,175,Delta IV,72
+35,72,Delta,
+35,175,Delta IV,72
+23,72,Delta,
+23,175,Delta IV,72
+311,74,Diamant,
+312,74,Diamant,
+313,74,Diamant,
+314,77,Energiya,
+315,77,Energiya,
+112,78,Epsilon,
+115,78,Epsilon,
+460,206,Eris,
+316,79,Europa,
+317,79,Europa,
+133,1,Falcon,
+164,1,Falcon,
+164,176,Falcon 9,1
+169,1,Falcon,
+169,176,Falcon 9,1
+145,1,Falcon,
+145,176,Falcon 9,1
+55,1,Falcon,
+55,176,Falcon 9,1
+14,1,Falcon,
+14,176,Falcon 9,1
+161,1,Falcon,
+179,215,Firefly Alpha,
+551,215,Firefly Alpha,
+5,84,GSLV,
+168,84,GSLV,
+30,86,H3,
+486,86,H3,
+204,86,H3,
+203,86,H3,
+530,208,HANBIT,
+529,208,HANBIT,
+320,88,H-II,
+321,88,H-II,
+322,88,H-II,
+48,88,H-II,
+32,88,H-II,
+77,88,H-II,
+324,91,Redstone,
+125,95,Kaituozhe,
+326,95,Kaituozhe,
+327,97,Kosmos,
+328,97,Kosmos,
+190,97,Kosmos,
+102,97,Kosmos,
+329,97,Kosmos,
+147,99,KSLV,
+65,100,Kuaizhou,
+194,100,Kuaizhou,
+135,100,Kuaizhou,
+473,105,Little Joe,
+470,105,Little Joe,
+120,106,Long March,
+92,106,Long March,
+92,212,Long March 1,106
+536,106,Long March,
+536,213,Long March 10,106
+537,106,Long March,
+537,213,Long March 10,106
+554,106,Long March,
+554,213,Long March 10,106
+47,106,Long March,
+47,204,Long March 11,106
+517,106,Long March,
+517,205,Long March 12,106
+538,106,Long March,
+538,205,Long March 12,106
+552,106,Long March,
+552,205,Long March 12,106
+266,106,Long March,
+266,109,Long March 2,106
+61,106,Long March,
+61,109,Long March 2,106
+267,106,Long March,
+267,109,Long March 2,106
+269,106,Long March,
+269,109,Long March 2,106
+66,106,Long March,
+66,109,Long March 2,106
+156,106,Long March,
+156,109,Long March 2,106
+17,106,Long March,
+17,109,Long March 2,106
+176,106,Long March,
+176,109,Long March 2,106
+268,106,Long March,
+268,109,Long March 2,106
+79,106,Long March,
+79,109,Long March 2,106
+84,106,Long March,
+84,109,Long March 2,106
+270,106,Long March,
+270,110,Long March 3,106
+71,106,Long March,
+71,110,Long March 3,106
+19,106,Long March,
+19,110,Long March 3,106
+50,106,Long March,
+50,110,Long March 3,106
+78,106,Long March,
+78,110,Long March 3,106
+90,106,Long March,
+90,110,Long March 3,106
+51,106,Long March,
+51,110,Long March 3,106
+36,106,Long March,
+36,110,Long March 3,106
+271,106,Long March,
+271,111,Long March 4,106
+10,106,Long March,
+10,111,Long March 4,106
+64,106,Long March,
+64,111,Long March 4,106
+128,106,Long March,
+128,112,Long March 5,106
+208,106,Long March,
+208,112,Long March 5,106
+508,106,Long March,
+508,112,Long March 5,106
+123,106,Long March,
+123,112,Long March 5,106
+54,106,Long March,
+54,113,Long March 6,106
+478,106,Long March,
+478,113,Long March 6,106
+510,106,Long March,
+510,113,Long March 6,106
+100,106,Long March,
+100,114,Long March 7,106
+216,106,Long March,
+216,114,Long March 7,106
+109,106,Long March,
+109,114,Long March 7,106
+462,106,Long March,
+462,115,Long March 8,106
+518,106,Long March,
+518,115,Long March 8,106
+477,106,Long March,
+477,115,Long March 8,106
+172,84,GSLV,
+82,119,Minotaur,
+82,118,Minotaur-C,
+383,119,Minotaur,
+383,118,Minotaur-C,
+384,119,Minotaur,
+384,118,Minotaur-C,
+385,119,Minotaur,
+385,118,Minotaur-C,
+386,119,Minotaur,
+386,118,Minotaur-C,
+387,119,Minotaur,
+387,118,Minotaur-C,
+175,119,Minotaur,
+108,119,Minotaur,
+85,119,Minotaur,
+52,119,Minotaur,
+13,119,Minotaur,
+502,146,Mir,
+501,146,Mir,
+494,120,Miura,
+509,120,Miura,
+184,122,R-7,
+335,122,R-7,
+106,122,R-7,
+198,123,MOMO,
+466,123,MOMO,
+336,124,Mu,
+337,124,Mu,
+338,124,Mu,
+339,124,Mu,
+340,124,Mu,
+334,124,Mu,
+12,99,KSLV,
+138,214,New Glenn,
+550,214,New Glenn,
+533,210,Nova,
+117,99,KSLV,
+119,117,Pegasus,
+132,117,Pegasus,
+129,117,Pegasus,
+173,117,Pegasus,
+118,117,Pegasus,
+191,130,Proton / UR-500,
+80,130,Proton / UR-500,
+95,130,Proton / UR-500,
+345,130,Proton / UR-500,
+346,130,Proton / UR-500,
+347,130,Proton / UR-500,
+348,130,Proton / UR-500,
+349,130,Proton / UR-500,
+350,130,Proton / UR-500,
+87,130,Proton / UR-500,
+152,130,Proton / UR-500,
+46,130,Proton / UR-500,
+94,130,Proton / UR-500,
+22,130,Proton / UR-500,
+7,131,PSLV,
+43,131,PSLV,
+178,131,PSLV,
+181,131,PSLV,
+38,131,PSLV,
+351,132,R-36O,
+352,132,R-36O,
+107,91,Redstone,
+3,134,Rokot,
+40,134,Rokot,
+39,136,Nodong,
+74,136,Nodong,
+355,138,Saturn,
+163,138,Saturn,
+93,138,Saturn,
+356,139,Scout,
+357,139,Scout,
+358,139,Scout,
+359,139,Scout,
+360,139,Scout,
+361,139,Scout,
+362,139,Scout,
+363,139,Scout,
+185,139,Scout,
+364,139,Scout,
+365,139,Scout,
+366,139,Scout,
+367,139,Scout,
+368,139,Scout,
+369,139,Scout,
+370,139,Scout,
+371,139,Scout,
+44,140,Shavit,
+110,140,Shavit,
+192,145,Smart Dragon,
+484,145,Smart Dragon,
+96,147,Soyuz,
+113,147,Soyuz,
+153,147,Soyuz,
+153,190,Soyuz 2,147
+373,147,Soyuz,
+374,147,Soyuz,
+375,147,Soyuz,
+376,147,Soyuz,
+24,147,Soyuz,
+24,190,Soyuz 2,147
+212,147,Soyuz,
+212,190,Soyuz 2,147
+45,147,Soyuz,
+45,190,Soyuz 2,147
+57,147,Soyuz,
+57,190,Soyuz 2,147
+15,147,Soyuz,
+15,190,Soyuz 2,147
+42,147,Soyuz,
+42,190,Soyuz 2,147
+134,147,Soyuz,
+134,190,Soyuz 2,147
+555,147,Soyuz,
+555,190,Soyuz 2,147
+60,147,Soyuz,
+60,190,Soyuz 2,147
+521,207,Soyuz-5,
+49,147,Soyuz,
+49,190,Soyuz 2,147
+171,147,Soyuz,
+171,190,Soyuz 2,147
+72,147,Soyuz,
+72,190,Soyuz 2,147
+37,147,Soyuz,
+378,147,Soyuz,
+143,149,Space Launch System,
+205,149,Space Launch System,
+379,154,Sputnik,
+469,154,Sputnik,
+468,154,Sputnik,
+122,155,S-Series,
+144,155,S-Series,
+522,156,Starship,
+528,156,Starship,
+527,156,Starship,
+464,156,Starship,
+207,156,Starship,
+380,157,Start,
+381,157,Start,
+382,157,Start,
+463,156,Starship,
+180,159,Terran,
+482,159,Terran,
+388,73,Thor,
+388,191,Thor-Able,73
+389,73,Thor,
+389,191,Thor-Able,73
+390,73,Thor,
+390,191,Thor-Able,73
+391,73,Thor,
+391,191,Thor-Able,73
+418,73,Thor,
+418,194,Thorad-Agena,73
+419,73,Thor,
+419,194,Thorad-Agena,73
+392,73,Thor,
+392,193,Thor-Agena,73
+393,73,Thor,
+393,193,Thor-Agena,73
+394,73,Thor,
+394,195,Thor-Burner,73
+395,73,Thor,
+395,195,Thor-Burner,73
+396,73,Thor,
+396,195,Thor-Burner,73
+398,73,Thor,
+398,192,Thor-Delta,73
+399,73,Thor,
+399,192,Thor-Delta,73
+400,73,Thor,
+400,192,Thor-Delta,73
+401,73,Thor,
+401,192,Thor-Delta,73
+402,73,Thor,
+402,192,Thor-Delta,73
+403,73,Thor,
+403,192,Thor-Delta,73
+404,73,Thor,
+404,192,Thor-Delta,73
+405,73,Thor,
+405,192,Thor-Delta,73
+406,73,Thor,
+406,192,Thor-Delta,73
+407,73,Thor,
+407,192,Thor-Delta,73
+408,73,Thor,
+408,192,Thor-Delta,73
+409,73,Thor,
+409,192,Thor-Delta,73
+410,73,Thor,
+410,192,Thor-Delta,73
+411,73,Thor,
+411,192,Thor-Delta,73
+412,73,Thor,
+412,192,Thor-Delta,73
+187,73,Thor,
+186,73,Thor,
+186,193,Thor-Agena,73
+397,73,Thor,
+413,73,Thor,
+416,73,Thor,
+416,193,Thor-Agena,73
+417,73,Thor,
+417,193,Thor-Agena,73
+414,73,Thor,
+414,193,Thor-Agena,73
+415,73,Thor,
+415,193,Thor-Agena,73
+420,70,Titan,
+420,196,Titan III,70
+420,197,Titan IIIB,196
+421,70,Titan,
+421,196,Titan III,70
+421,197,Titan IIIB,196
+422,70,Titan,
+422,196,Titan III,70
+422,197,Titan IIIB,196
+423,70,Titan,
+423,196,Titan III,70
+423,197,Titan IIIB,196
+424,70,Titan,
+424,198,Titan 34D,196
+424,196,Titan III,70
+425,70,Titan,
+425,198,Titan 34D,196
+425,196,Titan III,70
+426,70,Titan,
+426,198,Titan 34D,196
+426,196,Titan III,70
+427,70,Titan,
+427,199,Titan IV,70
+427,200,Titan IVA,199
+428,70,Titan,
+428,199,Titan IV,70
+428,200,Titan IVA,199
+429,70,Titan,
+429,199,Titan IV,70
+429,201,Titan IVB,199
+430,70,Titan,
+430,199,Titan IV,70
+430,200,Titan IVA,199
+431,70,Titan,
+431,199,Titan IV,70
+431,201,Titan IVB,199
+432,70,Titan,
+432,199,Titan IV,70
+432,200,Titan IVA,199
+433,70,Titan,
+433,199,Titan IV,70
+433,201,Titan IVB,199
+434,70,Titan,
+434,199,Titan IV,70
+434,200,Titan IVA,199
+435,70,Titan,
+435,199,Titan IV,70
+435,201,Titan IVB,199
+98,70,Titan,
+98,202,Titan II,70
+148,70,Titan,
+148,196,Titan III,70
+437,70,Titan,
+437,196,Titan III,70
+438,70,Titan,
+438,196,Titan III,70
+439,70,Titan,
+439,196,Titan III,70
+440,70,Titan,
+440,196,Titan III,70
+436,70,Titan,
+436,202,Titan II,70
+130,70,Titan,
+130,199,Titan IV,70
+441,162,Trailblazer,
+442,162,Trailblazer,
+443,163,Tsiklon,
+444,163,Tsiklon,
+445,163,Tsiklon,
+86,69,Taepodong,
+67,69,Taepodong,
+446,130,Proton / UR-500,
+167,3,Vega,
+127,3,Vega,
+548,3,Vega,
+549,3,Vega,
+532,209,Vikram,
+104,122,R-7,
+103,122,R-7,
+451,169,Vostok,
+452,169,Vostok,
+453,169,Vostok,
+454,169,Vostok,
+200,170,Vulcan,
+201,170,Vulcan,
+202,170,Vulcan,
+516,170,Vulcan,
+479,170,Vulcan,
+91,171,Zenith,
+11,171,Zenith,
+455,171,Zenith,
+456,171,Zenith,
+89,171,Zenith,
+457,171,Zenith,
+58,171,Zenith,
+160,203,Zhuque,
+199,203,Zhuque,
+519,203,Zhuque,
+556,203,Zhuque,
+539,203,Zhuque,
